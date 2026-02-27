@@ -1,0 +1,21 @@
+{
+  "name": "ownelectron",
+  "version": "1.0.0",
+  "description": "This is my built electron app v.1.0.0",
+  "keywords": [
+    "js",
+    "svelte",
+    "electron"
+  ],
+  "license": "ISC",
+  "author": "ACHYUTH KARTHIKEYA REDDY",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^40.6.1"
+  }
+}

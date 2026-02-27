@@ -1,0 +1,10 @@
+{
+
+    "semi": true,
+
+    "tabWidth" : 2,
+
+    "editorConfig" : true,
+
+    "singleQuote" : true
+}
